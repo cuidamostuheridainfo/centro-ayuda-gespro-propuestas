@@ -81,3 +81,7 @@ Jenny eligió Escudito **3D suave (volumen redondeado), color A: gris y azul GES
 - El agente de IA de Escudito y el envío real de tickets.
 - La migración de los videos a Cloudflare Stream.
 - El subdominio definitivo dentro de ethicalshields.ai (no decidido).
+
+## Dirección propia del centro de ayuda
+
+El 2 de diciembre de 2026 Jenny eligió `ayuda.ethicalshields.ai`. La portada abre directamente `centro-ayuda-demo.html`; la comparación anterior se conserva en `comparacion-escudito.html`. `CNAME` identifica el dominio para GitHub Pages. La activación requiere el registro de DNS y el certificado HTTPS. Este cambio conserva el contenido ya publicado; las pruebas locales de casos de soporte no se incluyen.
