@@ -85,3 +85,9 @@ Jenny eligió Escudito **3D suave (volumen redondeado), color A: gris y azul GES
 ## Dirección propia del centro de ayuda
 
 El 2 de diciembre de 2026 Jenny eligió `ayuda.ethicalshields.ai`. La portada abre directamente `centro-ayuda-demo.html`; la comparación anterior se conserva en `comparacion-escudito.html`. `CNAME` identifica el dominio para GitHub Pages. La activación requiere el registro de DNS y el certificado HTTPS. Este cambio conserva el contenido ya publicado; las pruebas locales de casos de soporte no se incluyen.
+
+## Panel de tickets y soluciones · demostración pública
+
+Desde el 2 de diciembre de 2026 también se puede revisar el panel en [ayuda.ethicalshields.ai/panel-escudito/](https://ayuda.ethicalshields.ai/panel-escudito/). Incluye categorías, usuarios ficticios, equipos y responsables, estatus, prioridades, matriz de SLA con resolución máxima de 24 horas, cierre y reapertura hasta 48 horas y revisión de soluciones para Escudito.
+
+Todos los datos del panel son inventados. Las acciones son simuladas y se descartan al recargar; no hay conexión a GESPRO ni información de clientes. Las metas por prioridad y el horario de soporte siguen pendientes de aprobación. La [guía del panel](panel-escudito/README.md) explica los recorridos y las pruebas locales.
